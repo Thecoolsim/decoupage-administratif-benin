@@ -1,0 +1,26 @@
+name: Proposer une commune
+description: Fournir la liste des arrondissements et localités d'une commune pas encore saisie
+title: "[Commune] "
+labels: ["nouvelle commune"]
+body:
+  - type: input
+    id: commune
+    attributes:
+      label: Commune
+    validations:
+      required: true
+  - type: textarea
+    id: liste
+    attributes:
+      label: Arrondissements et localités
+      description: Une ligne par localité, ou un bloc par arrondissement. Gardez l'orthographe exacte de la source, accents compris.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Lien ou référence complète (titre, éditeur, date). Indiquez aussi le total annoncé par la source, s'il existe.
+    validations:
+      required: true

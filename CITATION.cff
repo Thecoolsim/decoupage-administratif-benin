@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si vous réutilisez ces données, citez-les comme indiqué ci-dessous."
+type: dataset
+title: "Découpage administratif du Bénin"
+abstract: "Base de données ouverte et collaborative des départements, communes, arrondissements, quartiers de ville et villages du Bénin, chaque nom étant rattaché à sa source."
+authors:
+  - given-names: Simon
+    family-names: Adjatan
+  - name: "Contributeurs du projet Découpage administratif du Bénin"
+license: CC-BY-4.0
+date-released: 2026-12-20
+keywords:
+  - Bénin
+  - découpage administratif
+  - communes
+  - arrondissements
+  - villages
+  - quartiers de ville

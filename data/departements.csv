@@ -1,0 +1,13 @@
+id,nom,code_iso,latitude,longitude,coord_source
+alibori,Alibori,BJ-AL,11.33333,2.91667,geonames:2597271
+atacora,Atacora,BJ-AK,10.75000,1.66667,geonames:2395524
+atlantique,Atlantique,BJ-AQ,6.66667,2.25000,geonames:2395504
+borgou,Borgou,BJ-BO,9.75000,2.75000,geonames:2394992
+collines,Collines,BJ-CO,8.00000,2.16667,geonames:2597272
+couffo,Couffo,BJ-KO,7.08333,1.83333,geonames:2597273
+donga,Donga,BJ-DO,9.33333,1.78333,geonames:2597274
+littoral,Littoral,BJ-LI,6.36667,2.41667,geonames:2597275
+mono,Mono,BJ-MO,6.58333,1.83333,geonames:2392716
+oueme,Ouémé,BJ-OU,6.61667,2.51667,geonames:2392325
+plateau,Plateau,BJ-PL,7.16667,2.58333,geonames:2597277
+zou,Zou,BJ-ZO,7.25000,2.16667,geonames:2390719

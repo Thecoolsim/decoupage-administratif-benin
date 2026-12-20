@@ -1,0 +1,26 @@
+name: Signaler une erreur
+description: Un nom mal orthographié, un mauvais rattachement, une localité manquante ou en trop
+title: "[Erreur] "
+labels: ["erreur"]
+body:
+  - type: input
+    id: localite
+    attributes:
+      label: Localité, arrondissement ou commune concernée
+      description: Le nom ou l'identifiant (colonne id), par exemple cotonou/12e-arrondissement/haie-vive-cocotiers
+    validations:
+      required: true
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Quel est le problème ?
+      description: Ce qui figure dans la base, et ce qui devrait y figurer
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Lien ou référence du document qui justifie la correction. Si vous parlez d'expérience locale, précisez-le.
+    validations:
+      required: true
